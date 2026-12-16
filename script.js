@@ -74,7 +74,7 @@ form.addEventListener('submit', async e => {
     message: data.get('message'),
   };
   try {
-    const jobs = [fetch(scriptURL, { method: 'POST', body: data })];
+    const jobs = [fetch(scriptURL, { method: 'POST', body: data }).then(r => { if (!r.ok) throw new Error(r.status); })];
     if (window.emailjs) jobs.push(emailjs.send('service_jg2ftjl', 'template_ajsizh9', params));
     const results = await Promise.allSettled(jobs);
     if (results.every(r => r.status === 'rejected')) throw new Error('send failed');

@@ -1,310 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Deshan Vimukthi</title>
-    <link rel="icon" href="favicon-v2.ico" type="image/x-icon">
-   <link rel="icon" type="image/x-icon" href="images/logo.png">
-    <link rel="stylesheet" href="style.css">
-    <!-- box icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    
-    <script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-
-    </script>
-            <script type="text/javascript">
-            (function(){
-                emailjs.init({
-                    publicKey: "mewqWRi82ojIqvWox",
-                });
-            })();
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deshan Vimukthi De Silva — Software Engineer</title>
+  <meta name="description" content="Deshan Vimukthi De Silva — Software Engineer building enterprise ERP, HRIS, POS and SFA systems with C#, .NET, SQL Server and React. BSc (Hons) Software Engineering, First Class.">
+  <meta property="og:title" content="Deshan Vimukthi De Silva — Software Engineer">
+  <meta property="og:description" content="Software Engineer at TechXdoz and Altus Vera. .NET, SQL Server, REST APIs, Azure & AWS.">
+  <meta property="og:image" content="images/Deshan.png">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
-
 <body>
-    <!-- nav bar start -->
-    <header class="header">
-        <!-- nav logo -->
-        <a href="#home" class="logo"><img src="images/logo.png" alt="logo" class="logo"></a>
-        <!-- menu icon -->
-        <i class='bx bx-menu' id="menu-icon"></i>
-        <!-- menu list -->
-        <nav class="navbar">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#portfolio">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </nav>
-    </header>
-    <!-- nav bar end -->
-    <!-- home section start -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello It's me</h3>
-            <h1>Deshan Vimukthi</h1>
-            <h3>I'm a <span class="multiple-text"></span></h3>
-            <p>I am a dedicated Software Engineer with experience in full-stack development and project management, focused on building reliable, scalable, and user-centric software solutions. I enjoy working across the entire development lifecycle from planning and system design to implementation and deployment.</p>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-<p>As a Full-Stack Developer, I specialize in transforming ideas into functional applications using modern technologies, ensuring both performance and usability. Alongside development, my role as a Project Manager allows me to coordinate teams, manage timelines, and deliver projects efficiently while maintaining high quality standards.</p>
+  <header class="header" id="header">
+    <a href="#home" class="logo" aria-label="Home"><span>DV</span>De Silva</a>
+    <nav class="navbar" id="navbar" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="assets/Deshan_De_Silva_CV.pdf" class="btn btn-sm nav-cv" download>Download CV</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><i class='bx bx-menu'></i></button>
+  </header>
 
-<p>With a strong passion for continuous learning and innovation, I strive to create impactful digital solutions that solve real world problems.</p>
-               
-            <div class="social-media">
-                <a href="https://www.facebook.com/deshan.vimukthi.1276"><i class='bx bxl-facebook'></i></a>
-                <a href="https://www.linkedin.com/in/deshan-vimukthi-de-silva-11335b261/"><i class='bx bxl-linkedin' ></i></a>
-                <a href="https://github.com/DeshanDV1003"><i class='bx bxl-github'></i></a>
-            </div>
-            <a href="assets/Deshan_De_Silva_CV.pdf" class="btn" download> Download CV</a>
-
-        
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot"></span>Open to opportunities · Colombo, Sri Lanka</p>
+        <h1>Hi, I'm <span class="grad">Deshan Vimukthi</span></h1>
+        <h2 class="role">I'm a <span id="typed"></span><span class="caret">|</span></h2>
+        <p class="lead">Software Engineer building enterprise ERP, HRIS, POS and SFA systems with C#, .NET and SQL Server — for clients including LAUGFS Holdings and CBL Group. First Class graduate in Software Engineering.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Get in touch</a>
+          <a href="assets/Deshan_De_Silva_CV.pdf" class="btn btn-ghost" download><i class='bx bx-download'></i> Download CV</a>
         </div>
-        <div class="home-img">
-            <img src="images/Deshan.png" alt="Profile-pic">
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/deshan-vimukthi-de-silva-11335b261/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+          <a href="https://github.com/DeshanDV1003" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+          <a href="https://www.facebook.com/deshan.vimukthi.1276" target="_blank" rel="noopener" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+          <a href="mailto:deshanvimukthi482@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
         </div>
+      </div>
+      <div class="hero-img reveal">
+        <div class="ring"></div>
+        <img src="images/Deshan.png" alt="Deshan Vimukthi De Silva">
+      </div>
     </section>
-    <!-- home section end -->
-    <!-- about section start -->
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="images/Deshan1.jpeg" alt="">
-        </div>
-        <div class="about-content">
-            <h2 class="heading">About <span>Me</span></h2>
-            <h3>Software Engineer</h3>
-            <p>I am a motivated Software Engineer with experience in full-stack application development, system analysis, and project coordination, focused on building scalable, efficient, and user centered software solutions. I work across the full development lifecycle from requirement analysis and system design to implementation, testing, and deployment ensuring business logic is effectively translated into reliable technical solutions.</p>
 
-<p>As a Full-Stack Developer, I have hands on experience with technologies such as C#, Java, JavaScript, ASP.NET Core, React, and databases including MySQL, SQL Server, and MongoDB. I prioritize clean architecture, performance optimization, security, and responsive design to deliver maintainable, high quality applications.</p>
-
-<p>Alongside development, I contribute as a Project Manager and Technical Lead, applying Agile methodologies to plan, coordinate, and deliver projects efficiently. I am driven by continuous learning and innovation, aiming to create impactful digital solutions that solve real world problems.
-            </p>
-            <a href="#education" class="btn">Read More</a>
-        </div>
+    <!-- STATS -->
+    <section class="stats reveal" aria-label="Highlights">
+      <div class="stat"><strong>2 yrs</strong><span>Industry experience</span></div>
+      <div class="stat"><strong>3.80</strong><span>GPA · First Class</span></div>
+      <div class="stat"><strong>4+</strong><span>Enterprise system types</span></div>
+      <div class="stat"><strong>2</strong><span>Current roles</span></div>
     </section>
-    <!-- about section end -->
-    <!-- education section start -->
-    <section class="education" id="education">
-        <h2 class="heading">My <span>Journey</span></h2>
-        <div class="education-row">
-            <div class="education-column">
-                <!-- education column start -->
-                <h3 class="title">Education</h3>
-                <div class="education-box">
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i>2017-2020</div>
-                            <h3>GCE Advanced Level (Biological Science)</h3>
-                            <p>I completed my GCE Advanced Level (A/L) in the Biological Science stream at <a href="https://www.facebook.com/SAC.Galle/">St. Aloysius’ College, Galle</a>, studying Biology, Physics, and Chemistry. This academic background strengthened my analytical thinking, scientific reasoning, and problem solving abilities, providing a solid foundation that supports my approach to software engineering and technical problem solving.</p>
 
-                        </div>
-                    </div>
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i>2022-Present</div>
-                            <h3>Undergraduate - NSBM Green University</h3>
-                            <p>I am currently pursuing a Bachelor’s degree in <b>Software Engineering</b> at <a href="https://www.nsbm.ac.lk/">NSBM Green University</a> , where I am developing strong technical expertise in software development, system analysis, database management, and project based learning. Through my undergraduate studies, I have gained hands on experience with modern programming languages, frameworks, and development methodologies while strengthening my teamwork, communication, and project management skills.
-                                 </p>
-                            
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-            <!-- education column end -->
-            <!-- experience column start -->
-            <div class="education-column">
-                <h3 class="title">Experience</h3>
-                <div class="education-box">
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i>2022-2023</div>
-                            <h3>Web Developer</h3>
-                            <p>From 2022 to 2023, I worked as a Web Developer, focusing on designing and developing responsive, user friendly websites and web applications. During this period, I gained hands on experience with HTML, CSS, JavaScript, PHP, and UI design using Figma, ensuring cross browser compatibility and performance optimization. I was involved in both frontend development and basic backend functionality, translating client and project requirements into functional solutions while maintaining clean code and consistent, user centered UI designs.</p></div>
-                    </div>
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i>Since 2023</div>
-                            <h3>Software Engineer</h3>
-                            <p>Since 2023, I have been working as a Software Engineer, focusing on building scalable, secure, and maintainable software systems. My responsibilities include full stack development, system analysis, database design, and API integration, using technologies such as ASP.NET Core, React, Java, and SQL based databases. I also contribute to project planning, technical decision making, and Agile based development processes, ensuring high quality delivery and continuous improvement of software solutions.</p>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-            <!-- experience column end -->
-        </div>
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about-img reveal"><img src="images/Deshan1.jpeg" alt="Deshan at work"></div>
+      <div class="about-text reveal">
+        <p class="kicker">About me</p>
+        <h2 class="heading">Turning business requirements into <span class="grad">reliable software</span></h2>
+        <p>I design, develop and maintain enterprise software — ERP, HRIS, POS and Sales Force Automation systems. I work with cross-functional teams to analyse business requirements, implement scalable features and improve system performance.</p>
+        <p>My day-to-day includes financial modules such as Bank Reconciliation, REST API integration, SQL Server optimisation, production troubleshooting, IIS server administration, deployments, code reviews and technical documentation.</p>
+        <p>Alongside my role at TechXdoz, I work part-time at Altus Vera on MLOps and cybersecurity-related engineering, with a growing focus on AI agents. At university I led student communities as President of CompuVate and Chief Technical Lead of the Software Engineering Students Association.</p>
+      </div>
     </section>
-    <!-- education section end -->
-    <!-- skill section start -->
-    <section class="skills" id="skills">
-        <h2 class="heading">My <span>Skills</span></h2>
-        <div class="skills-row">
-            <div class="skills-column">
-                <h3 class="title">Coding Skills</h3>
 
-                <div class="skill-box">
-                    <div class="skill-content">
-                        <div class="progress">
-                            <h3>HTML <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>CSS <span>80%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>JavaScript <span>70%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-    
-                        <div class="progress">
-                            <h3>Python <span>30%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>Java <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                      
-                        <div class="progress">
-                            <h3>C# <span>70%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="skills-column">
-                <h3 class="title">Professional Skills</h3>
-
-                <div class="skill-box">
-                    <div class="skill-content">
-                        <div class="progress">
-                            <h3>Web Design <span>80%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>Web development <span>60%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>Application development <span>60%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>ERP / POS / SFA / HRIS <span>95%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>Project management <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>Business Analytics <span>95%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <p class="kicker reveal">Career</p>
+      <h2 class="heading reveal">Work <span class="grad">experience</span></h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="tl-head"><h3>Software Engineer</h3><span class="date">Oct 2026 — Present</span></div>
+          <p class="org">TechXdoz (Pvt) Ltd · Colombo · Hybrid</p>
+          <ul>
+            <li>Design, develop and maintain enterprise ERP, HRIS, POS and SFA systems, including financial modules such as Bank Reconciliation.</li>
+            <li>Integrate REST APIs, optimise SQL Server databases and troubleshoot production issues.</li>
+            <li>Manage IIS application servers, deploy updates, contribute to code reviews and maintain documentation.</li>
+          </ul>
+          <div class="tags"><span>C#</span><span>ASP.NET</span><span>.NET</span><span>SQL Server</span><span>IIS</span><span>REST APIs</span></div>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h3>Software Engineer <em>(Part-time)</em></h3><span class="date">Oct 2026 — Present</span></div>
+          <p class="org">Altus Vera · Colombo · Hybrid</p>
+          <ul>
+            <li>Work on MLOps and cybersecurity-related software engineering tasks.</li>
+            <li>Contribute to project management and team leadership.</li>
+          </ul>
+          <div class="tags"><span>MLOps</span><span>Cybersecurity</span><span>Project Management</span></div>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h3>Associate Software Engineer</h3><span class="date">Jan 2026 — Oct 2026</span></div>
+          <p class="org">TechXdoz (Pvt) Ltd</p>
+          <ul>
+            <li>Built and enhanced ERP, HRIS, POS and SFA modules; developed Bank Reconciliation and other financial features.</li>
+            <li>Worked with C#, ASP.NET, .NET, SQL Server, Java Spring Boot, IIS, REST APIs, Git, Azure, AWS and Docker.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h3>Junior Software Engineer</h3><span class="date">Aug 2025 — Jan 2026</span></div>
+          <p class="org">TechXdoz (Pvt) Ltd</p>
+          <ul><li>Delivered new modules and feature updates, developed application logic, APIs and database functions, and supported IIS deployments.</li></ul>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h3>Trainee Business Solution Analyst</h3><span class="date">Aug 2025 — Jan 2026</span></div>
+          <p class="org">eVision Microsystems · Panadura</p>
+          <ul><li>Project management and business process analysis.</li></ul>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h3>Software Engineer Intern</h3><span class="date">Jan 2025 — Jul 2025</span></div>
+          <p class="org">TechXdoz (Pvt) Ltd</p>
+          <ul><li>Contributed to ERP, HRIS, POS and SFA applications — feature implementation, debugging, database tasks, testing and bug fixing.</li></ul>
+        </li>
+      </ol>
     </section>
-    <!-- skill section end -->
-    <!-- project section start -->
-    <section class="portfolio" id="portfolio">
-        <h2 class="heading">Latest <span>Project</span></h2>
-    
-        <div class="portfolio-container">
-            <div class="portfolio-box">
-                <img src="images/java.webp" alt="">
-                <div class="portfolio-layer">
-                    <h3>Java</h3>
-                    <h4>E-commerce</h4>
-                    <p>An E-commerce website developed by Java servlet.</p>
-                    <a href="https://github.com/DeshanDV1003/DEA-Final.Assignment.-22.2.git"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
 
-           <div class="portfolio-box">
-                <img src="images/auction.jpeg" alt="">
-                <div class="portfolio-layer">
-                    <h3>.NET</h3>
-                    <h4>Auction Website</h4>
-                    <p>Auction System for bid properties.</p>
-                    <a href="https://github.com/DeshanDV1003/Ruin.git"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <div class="portfolio-box">
-                <img src="images/mysales.png" alt="">
-                <div class="portfolio-layer">
-                    <h3>.NET Core MVC</h3>
-                    <h4>Customer Handling System</h4>
-                    <p>Customer and Item Management using .Net Core MVC </p>
-                    <a href="https://www.figma.com/design/oQ560p3jaGcIP5QQl9A7a5/UGC-Redesign?node-id=697-11221&t=kKkz7BTwoELdyUzN-1"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-         
-        </div>      
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <p class="kicker reveal">Toolbox</p>
+      <h2 class="heading reveal">Skills &amp; <span class="grad">technologies</span></h2>
+      <div class="skill-grid">
+        <div class="card reveal"><i class='bx bx-code-curly'></i><h3>Languages</h3><div class="chips"><span>C#</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>C++</span><span>C</span></div></div>
+        <div class="card reveal"><i class='bx bx-layer'></i><h3>Frameworks</h3><div class="chips"><span>.NET Core</span><span>ASP.NET</span><span>Blazor</span><span>React</span><span>React Native</span><span>Spring Boot</span><span>Node.js</span><span>Express.js</span></div></div>
+        <div class="card reveal"><i class='bx bx-data'></i><h3>Databases</h3><div class="chips"><span>SQL Server</span><span>MySQL</span><span>MongoDB</span><span>SQLite</span></div></div>
+        <div class="card reveal"><i class='bx bx-cloud'></i><h3>Cloud &amp; DevOps</h3><div class="chips"><span>Azure</span><span>AWS</span><span>Docker</span><span>IIS</span><span>Git</span><span>GitHub</span><span>Bitbucket</span></div></div>
+        <div class="card reveal"><i class='bx bx-shield-quarter'></i><h3>MLOps &amp; Security</h3><div class="chips"><span>MLOps</span><span>Cybersecurity</span></div></div>
+        <div class="card reveal"><i class='bx bx-check-shield'></i><h3>Testing</h3><div class="chips"><span>Manual Testing</span><span>Automation Testing</span><span>Postman</span><span>JMeter</span></div></div>
+        <div class="card reveal"><i class='bx bx-briefcase-alt-2'></i><h3>Domains</h3><div class="chips"><span>ERP</span><span>HRIS</span><span>POS</span><span>SFA</span><span>Bank Reconciliation</span></div></div>
+        <div class="card reveal"><i class='bx bx-group'></i><h3>Ways of working</h3><div class="chips"><span>Agile</span><span>Project Management</span><span>Team Leadership</span><span>Business Analysis</span><span>Figma</span></div></div>
+      </div>
     </section>
-    <!-- project section end -->
-    <!-- contact section start -->
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me</span></h2>
-        <form 
-            name="contact-form"
-            action=""
-            method="post">
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="text" id="full-name"   name="full-name" placeholder="Full Name" required>
-                    <span class="focus"></span>
-                </div>
-                <div class="input-field">
-                    <input type="email" id="email"   name="email" placeholder="Email" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="tel"  id="mobile-number"  name="mobile-number" placeholder="Mobile Number" required>
-                    <span class="focus"></span>
-                </div>
-                <div class="input-field">
-                    <input type="text" id="subject"     name="subject" placeholder="Subject" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-            <div class="textarea-field">
-                <textarea cols="30" rows="10" id="message"    name="message" placeholder="Your Message" required></textarea>
-                <span class="focus"></span>
-            </div>
-            <div id="status-message" class="status-message"></div>
-            <div class="btn-box btns">
-                <button type="submit" onclick="sendMail()" value="Submit" id="submit" class="btn">Submit</button>
-            </div>
-        </form>
-    </section>
-    <!-- contact section end -->
-    <!-- footer start -->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright &copy; 2026 by Deshan Vimukthi | All Right Reserved.</p>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
-    </footer>
-    <!-- footer end -->
-    <!-- typed js -->
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <!-- scroll reveal -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <!-- custom js -->
-    <script src="script.js"></script>
 
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <p class="kicker reveal">Work</p>
+      <h2 class="heading reveal">Selected <span class="grad">projects</span></h2>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-buildings'></i><span class="p-type">Professional</span></div>
+          <h3>Enterprise ERP Systems</h3>
+          <p>ERP modules for LAUGFS Holdings and CBL Group — enhancements, bug fixes and performance optimisation.</p>
+          <div class="tags"><span>C#</span><span>ASP.NET</span><span>SQL Server</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-store'></i><span class="p-type">Professional</span></div>
+          <h3>POS, SFA &amp; HRIS Systems</h3>
+          <p>Sales, inventory, billing and reporting features for retail POS, plus SFA and HRIS modules with production support.</p>
+          <div class="tags"><span>.NET</span><span>React Native</span><span>SQLite</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-bar-chart-alt-2'></i><a href="https://github.com/DeshanDV1003/MySalesMvc" target="_blank" rel="noopener" aria-label="MySalesMvc on GitHub"><i class='bx bxl-github'></i></a></div>
+          <h3>MySalesMvc</h3>
+          <p>ASP.NET Core MVC web app with Identity authentication and MySQL — customer and item CRUD, dashboard analytics and user management.</p>
+          <div class="tags"><span>ASP.NET Core MVC</span><span>Identity</span><span>MySQL</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-user-pin'></i><a href="https://github.com/DeshanDV1003/mysales" target="_blank" rel="noopener" aria-label="mysales on GitHub"><i class='bx bxl-github'></i></a></div>
+          <h3>MySales CRM</h3>
+          <p>CRM for managing customers with full CRUD — a C# .NET Core API with a Blazor front end in a client–server pattern.</p>
+          <div class="tags"><span>.NET Core API</span><span>Blazor</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-purchase-tag'></i><a href="https://github.com/DeshanDV1003/Ruin" target="_blank" rel="noopener" aria-label="Ruin on GitHub"><i class='bx bxl-github'></i></a></div>
+          <h3>Sky Auction System</h3>
+          <p>Auction bidding system that handles bids, with database integration and testing.</p>
+          <div class="tags"><span>C#</span><span>.NET</span><span>SQL Server</span><span>Swagger</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-package'></i><span class="p-type">Microservices</span></div>
+          <h3>Sales &amp; Inventory System</h3>
+          <p>Spring Boot microservice application with authentication, customer, item and inventory management.</p>
+          <div class="tags"><span>Spring Boot</span><span>Hibernate</span><span>Docker</span><span>AWS</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-camera-movie'></i><a href="https://github.com/DeshanDV1003/DV-Movie-Finder" target="_blank" rel="noopener" aria-label="DV Movie Finder on GitHub"><i class='bx bxl-github'></i></a></div>
+          <h3>DV Movie Finder</h3>
+          <p>Neon-themed web app that searches movies via the OMDb API — title, plot, cast, IMDb rating, runtime and poster, with animations.</p>
+          <div class="tags"><span>JavaScript</span><span>CSS</span><span>OMDb API</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="p-top"><i class='bx bx-shopping-bag'></i><a href="https://github.com/DeshanDV1003/DEA-Final.Assignment.-22.2" target="_blank" rel="noopener" aria-label="Perfume e-commerce on GitHub"><i class='bx bxl-github'></i></a></div>
+          <h3>Perfume E-Commerce App</h3>
+          <p>E-commerce application for a perfume brand built with Java technologies.</p>
+          <div class="tags"><span>Java</span><span>Servlets</span><span>MySQL</span></div>
+        </article>
+      </div>
+      <div class="center reveal"><a href="https://github.com/DeshanDV1003?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost"><i class='bx bxl-github'></i> More on GitHub</a></div>
+    </section>
+
+    <!-- EDUCATION & LEADERSHIP -->
+    <section class="section" id="education">
+      <p class="kicker reveal">Background</p>
+      <h2 class="heading reveal">Education &amp; <span class="grad">leadership</span></h2>
+      <div class="edu-grid">
+        <div class="card edu reveal">
+          <span class="date">Oct 2022 — Dec 2026</span>
+          <h3>BSc (Hons) Software Engineering</h3>
+          <p class="org">NSBM Green University</p>
+          <p><strong class="grad">First Class Honours · GPA 3.80 / 4.00</strong></p>
+          <p>Software design, system analysis, database management and full application development.</p>
+        </div>
+        <div class="card edu reveal">
+          <span class="date">2017 — 2020</span>
+          <h3>G.C.E. Advanced Level</h3>
+          <p class="org">St. Aloysius' College, Galle</p>
+          <p>Biological Science stream.</p>
+        </div>
+        <div class="card edu reveal">
+          <h3>Leadership &amp; involvement</h3>
+          <ul class="lead-list">
+            <li><strong>President</strong> — CompuVate Association, NSBM <span>2024 – 2026</span></li>
+            <li><strong>Chief Technical Lead</strong> — Software Engineering Students Association, NSBM <span>2025 – 2026</span></li>
+            <li><strong>Secretary</strong> — IEEE Student Branch, NSBM <span>2025 – 2026</span></li>
+          </ul>
+        </div>
+        <div class="card edu reveal">
+          <h3>Certifications</h3>
+          <ul class="lead-list">
+            <li><strong>Business Analysis &amp; Process Management</strong> — Coursera</li>
+            <li><strong>Full Stack Engineering</strong> (in progress) — University of Moratuwa</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact-info reveal">
+        <p class="kicker">Contact</p>
+        <h2 class="heading">Let's build something <span class="grad">together</span></h2>
+        <p>Open to Software Engineer roles — on-site, hybrid or remote. The fastest way to reach me is email.</p>
+        <a class="contact-line" href="mailto:deshanvimukthi482@gmail.com"><i class='bx bx-envelope'></i>deshanvimukthi482@gmail.com</a>
+        <a class="contact-line" href="tel:+94766057528"><i class='bx bx-phone'></i>(+94) 76 605 7528</a>
+        <p class="contact-line"><i class='bx bx-map'></i>Colombo, Sri Lanka</p>
+      </div>
+      <form class="card form reveal" name="contact-form" id="contact-form">
+        <div class="row">
+          <label>Full name<input type="text" id="full-name" name="full-name" required></label>
+          <label>Email<input type="email" id="email" name="email" required></label>
+        </div>
+        <div class="row">
+          <label>Mobile number<input type="tel" id="mobile-number" name="mobile-number"></label>
+          <label>Subject<input type="text" id="subject" name="subject" required></label>
+        </div>
+        <label>Message<textarea id="message" name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn" id="submit">Send message <i class='bx bx-send'></i></button>
+        <p id="status-message" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Deshan Vimukthi De Silva</p>
+    <a href="#home" class="to-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

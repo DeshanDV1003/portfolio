@@ -59,7 +59,7 @@ const scriptURL = 'https://script.google.com/macros/s/AKfycbxsWjTNU04lGM7fOdUF15
 const form = document.getElementById('contact-form');
 const statusMessage = document.getElementById('status-message');
 const submitBtn = document.getElementById('submit');
-if (window.emailjs) emailjs.init({ publicKey: 'mewqWRi82ojIqvWox' });
+if (window.emailjs) emailjs.init({ publicKey: 'Nxds5uvSi-8cjwBiV' });
 
 form.addEventListener('submit', async e => {
   e.preventDefault();
@@ -75,7 +75,7 @@ form.addEventListener('submit', async e => {
   };
   try {
     const jobs = [fetch(scriptURL, { method: 'POST', body: data }).then(r => { if (!r.ok) throw new Error(r.status); })];
-    if (window.emailjs) jobs.push(emailjs.send('service_jg2ftjl', 'template_ajsizh9', params));
+    if (window.emailjs) jobs.push(emailjs.send('service_e91f38p', 'template_t5wnk4h', params));
     const results = await Promise.allSettled(jobs);
     if (results.every(r => r.status === 'rejected')) throw new Error('send failed');
     statusMessage.textContent = "Thanks! Your message has been sent — I'll get back to you soon.";
